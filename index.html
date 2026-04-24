@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tauruses Take On Cabo — Packing List</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Fredoka:wght@400;500;600;700&family=Caveat:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #FDF4D9;
+    --cream-dark: #F7E7B8;
+    --coral: #E27B8E;
+    --coral-dark: #C25A70;
+    --teal: #5FB8B8;
+    --teal-dark: #3E9595;
+    --green: #6AAA5E;
+    --green-dark: #4D8843;
+    --sky: #A8D5E8;
+    --sky-dark: #7FC2DF;
+    --pink-soft: #FFD4DC;
+    --gold: #D4B250;
+    --ink: #3A3A3A;
+    --ink-soft: #5A5A5A;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Fredoka', -apple-system, sans-serif;
+    background: var(--cream);
+    background-image:
+      radial-gradient(circle at 10% 15%, rgba(226,123,142,0.08) 0%, transparent 40%),
+      radial-gradient(circle at 90% 85%, rgba(95,184,184,0.10) 0%, transparent 40%),
+      radial-gradient(circle at 85% 20%, rgba(106,170,94,0.06) 0%, transparent 35%);
+    color: var(--ink);
+    line-height: 1.55;
+    padding: 20px;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; }
+
+  /* ── HERO ── */
+  .hero {
+    position: relative;
+    background: linear-gradient(135deg, var(--sky) 0%, var(--sky-dark) 100%);
+    border-radius: 32px;
+    padding: 60px 40px 90px;
+    text-align: center;
+    overflow: hidden;
+    margin-bottom: 36px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    bottom: -20px; left: 0; right: 0; height: 80px;
+    background:
+      radial-gradient(ellipse at 10% 100%, var(--cream) 0%, var(--cream) 15%, transparent 16%),
+      radial-gradient(ellipse at 30% 100%, var(--cream) 0%, var(--cream) 18%, transparent 19%),
+      radial-gradient(ellipse at 55% 100%, var(--cream) 0%, var(--cream) 16%, transparent 17%),
+      radial-gradient(ellipse at 80% 100%, var(--cream) 0%, var(--cream) 18%, transparent 19%),
+      linear-gradient(to bottom, transparent 40%, var(--cream) 41%);
+  }
+  .hero-title {
+    font-family: 'Caveat Brush', cursive;
+    font-size: clamp(42px, 7vw, 82px);
+    color: var(--coral-dark);
+    letter-spacing: 2px; line-height: 1;
+    text-shadow: 3px 3px 0 rgba(255,255,255,0.5);
+  }
+  .hero-sub { font-family: 'Caveat', cursive; font-size: 28px; color: white; margin-top: 8px; font-weight: 600; }
+  .hero-dates {
+    display: inline-block; margin-top: 18px;
+    background: var(--cream-dark); color: var(--coral-dark);
+    padding: 10px 24px; border-radius: 999px;
+    font-weight: 600; font-size: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+  .hero-emoji { font-size: 28px; margin: 0 4px; }
+  .palm { position: absolute; font-size: 80px; opacity: 0.7; }
+  .palm-l { top: 30px; left: 20px; transform: rotate(-20deg); }
+  .palm-r { bottom: 40px; right: 20px; transform: rotate(20deg); }
+
+  /* ── SECTION TITLES ── */
+  .section-title {
+    font-family: 'Caveat Brush', cursive; font-size: 42px;
+    color: var(--green-dark); text-align: center;
+    margin: 40px 0 20px; letter-spacing: 1px;
+  }
+  .section-sub { text-align: center; font-size: 15px; color: var(--ink-soft); margin-bottom: 24px; font-style: italic; }
+
+  /* ── FIT GALLERY OVERVIEW ── */
+  .gallery-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(108px, 1fr));
+    gap: 12px; margin-bottom: 32px;
+  }
+  .gallery-day-thumb {
+    background: white; border-radius: 18px; padding: 10px 8px;
+    text-align: center; box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+    border: 2px solid var(--cream-dark); cursor: pointer;
+    transition: transform 0.2s;
+  }
+  .gallery-day-thumb:hover { transform: translateY(-3px); }
+  .gallery-day-thumb .gd-num { font-family: 'Caveat Brush', cursive; font-size: 17px; color: var(--coral-dark); margin-bottom: 6px; }
+  .gallery-day-thumb .gd-imgs { display: flex; flex-wrap: wrap; gap: 3px; justify-content: center; min-height: 60px; align-items: center; }
+  .gallery-day-thumb .gd-imgs img { width: 52px; height: 52px; object-fit: cover; border-radius: 9px; border: 2px solid var(--cream-dark); cursor: zoom-in; }
+  .gallery-day-thumb .gd-empty { width: 52px; height: 52px; border: 2px dashed #ddd; border-radius: 9px; display: flex; align-items: center; justify-content: center; font-size: 18px; color: #ccc; }
+  .gallery-day-thumb .gd-date { font-size: 10px; color: var(--ink-soft); margin-top: 5px; }
+
+  /* ── DAY CARDS ── */
+  .days { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+  .day-card {
+    background: white; border-radius: 24px; padding: 24px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+    border: 3px solid var(--cream-dark); position: relative; transition: transform 0.2s;
+  }
+  .day-card:hover { transform: translateY(-4px); }
+  .day-tag {
+    position: absolute; top: -12px; left: 20px;
+    background: var(--coral); color: white;
+    font-family: 'Caveat Brush', cursive; font-size: 22px;
+    padding: 4px 16px; border-radius: 999px; letter-spacing: 1px;
+    box-shadow: 0 3px 8px rgba(194,90,112,0.3);
+  }
+  .day-card.teal .day-tag { background: var(--teal); box-shadow: 0 3px 8px rgba(62,149,149,0.3); }
+  .day-card.green .day-tag { background: var(--green); box-shadow: 0 3px 8px rgba(77,136,67,0.3); }
+  .day-card.sky .day-tag { background: var(--sky-dark); box-shadow: 0 3px 8px rgba(127,194,223,0.3); }
+  .day-card.gold { background: linear-gradient(135deg, #FFF7D6 0%, #F7E7B8 100%); border-color: var(--gold); }
+  .day-card.gold .day-tag { background: #1a1a1a; color: var(--gold); box-shadow: 0 3px 8px rgba(0,0,0,0.4); }
+  .day-title { font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 17px; color: var(--ink); margin-top: 10px; margin-bottom: 14px; }
+  .day-date { color: var(--coral-dark); font-weight: 500; }
+
+  /* ── FIT ROWS ── */
+  .fit-wrap { margin-bottom: 6px; border-radius: 12px; overflow: hidden; }
+  .fit-wrap.drag-over .fit { opacity: 0.85; }
+  .fit-wrap.drag-over .fit-strip { background: rgba(226,123,142,0.12) !important; outline: 2px dashed var(--coral); outline-offset: -2px; }
+
+  .fit {
+    padding: 9px 10px; font-size: 14px;
+    display: flex; align-items: center; gap: 8px; line-height: 1.4;
+  }
+  .fit-label { font-weight: 600; color: var(--teal-dark); flex-shrink: 0; }
+  .fit-desc { flex: 1; min-width: 0; }
+  .fit.beach { background: rgba(168,213,232,0.25); }
+  .fit.club  { background: rgba(226,123,142,0.15); }
+  .fit.activity { background: rgba(106,170,94,0.15); }
+  .fit.travel   { background: rgba(247,231,184,0.5); }
+  .fit.dinner   { background: rgba(255,212,220,0.5); }
+  .fit.black    { background: #2a2a2a; color: #f0f0f0; }
+  .fit.black .fit-label { color: var(--gold); }
+
+  /* camera button */
+  .cam-btn {
+    flex-shrink: 0; background: none;
+    border: 1.5px dashed rgba(0,0,0,0.14); border-radius: 8px;
+    padding: 3px 7px; cursor: pointer; font-size: 13px;
+    transition: all 0.15s; position: relative;
+    line-height: 1; color: inherit; opacity: 0.55;
+  }
+  .cam-btn:hover { border-color: var(--coral); opacity: 1; background: rgba(226,123,142,0.1); }
+  .cam-btn.has-photos { opacity: 1; border-style: solid; border-color: var(--coral); }
+  .fit.black .cam-btn { border-color: rgba(255,255,255,0.2); }
+  .fit.black .cam-btn:hover { border-color: var(--gold); }
+  .count-dot {
+    position: absolute; top: -5px; right: -5px;
+    background: var(--coral); color: white;
+    font-size: 9px; font-weight: 700; font-family: 'Fredoka', sans-serif;
+    min-width: 14px; height: 14px; padding: 0 2px;
+    border-radius: 7px; display: flex; align-items: center; justify-content: center;
+    border: 1.5px solid white;
+  }
+
+  /* photo strip under each fit */
+  .fit-strip {
+    display: flex; flex-wrap: wrap; gap: 5px;
+    padding: 6px 8px 5px;
+    transition: background 0.15s;
+  }
+  .fit-strip:not(:has(.fp)) { display: none; }
+  .fp { position: relative; }
+  .fp img {
+    width: 56px; height: 72px;
+    object-fit: cover; border-radius: 8px;
+    cursor: zoom-in; display: block;
+    border: 2px solid rgba(0,0,0,0.07);
+    transition: transform 0.15s;
+  }
+  .fp img:hover { transform: scale(1.06); }
+  .fp .rm {
+    position: absolute; top: -5px; right: -5px;
+    width: 16px; height: 16px;
+    background: var(--coral-dark); color: white;
+    border: 2px solid white; border-radius: 50%;
+    font-size: 9px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 900; box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+    line-height: 1;
+  }
+  .fp .rm:hover { background: #900; }
+
+  /* strip color matching */
+  .fit.beach ~ .fit-strip  { background: rgba(168,213,232,0.15); }
+  .fit.club  ~ .fit-strip  { background: rgba(226,123,142,0.10); }
+  .fit.activity ~ .fit-strip { background: rgba(106,170,94,0.10); }
+  .fit.travel   ~ .fit-strip { background: rgba(247,231,184,0.35); }
+  .fit.dinner   ~ .fit-strip { background: rgba(255,212,220,0.35); }
+  .fit.black    ~ .fit-strip { background: #1e1e1e; }
+
+  .have, .need {
+    display: inline-block; font-size: 11px;
+    padding: 2px 8px; border-radius: 999px;
+    font-weight: 600; margin-left: 5px; vertical-align: middle;
+  }
+  .have { background: #D4F1D4; color: var(--green-dark); }
+  .need { background: #FFE2E8; color: var(--coral-dark); }
+  .flag {
+    display: inline-block; background: var(--gold); color: #2a2a2a;
+    font-size: 10px; font-weight: 700; padding: 2px 7px;
+    border-radius: 999px; margin-left: 4px;
+    letter-spacing: 0.5px; text-transform: uppercase;
+  }
+
+  /* ── LIGHTBOX ── */
+  .lightbox {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.9);
+    z-index: 9999; display: none;
+    align-items: center; justify-content: center;
+    cursor: zoom-out; padding: 20px;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 90vw; max-height: 90vh; object-fit: contain; border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,0.5); }
+  .lb-close { position: absolute; top: 18px; right: 24px; color: white; font-size: 38px; cursor: pointer; opacity: 0.8; line-height: 1; font-family: 'Fredoka', sans-serif; }
+  .lb-close:hover { opacity: 1; }
+
+  /* ── CHECKLISTS ── */
+  .checklist-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+  .checklist { background: white; border-radius: 24px; padding: 24px; box-shadow: 0 6px 20px rgba(0,0,0,0.06); border-top: 6px solid var(--coral); }
+  .checklist.teal   { border-top-color: var(--teal); }
+  .checklist.green  { border-top-color: var(--green); }
+  .checklist.sky    { border-top-color: var(--sky-dark); }
+  .checklist.yellow { border-top-color: var(--gold); }
+  .checklist-title { font-family: 'Caveat Brush', cursive; font-size: 28px; color: var(--ink); margin-bottom: 12px; }
+  .checklist ul { list-style: none; }
+  .checklist li {
+    padding: 7px 0; font-size: 14.5px;
+    display: flex; align-items: flex-start; gap: 10px;
+    cursor: pointer; user-select: none; color: var(--ink-soft);
+    border-bottom: 1px dashed rgba(0,0,0,0.06);
+  }
+  .checklist li:last-child { border-bottom: none; }
+  .checklist li::before {
+    content: ''; display: inline-block;
+    width: 18px; height: 18px;
+    border: 2px solid var(--coral); border-radius: 6px;
+    flex-shrink: 0; margin-top: 2px; transition: all 0.15s;
+  }
+  .checklist.teal   li::before { border-color: var(--teal); }
+  .checklist.green  li::before { border-color: var(--green); }
+  .checklist.sky    li::before { border-color: var(--sky-dark); }
+  .checklist.yellow li::before { border-color: var(--gold); }
+  .checklist li.checked { color: #B0B0B0; text-decoration: line-through; }
+  .checklist li.checked::before { background: var(--coral); content: '✓'; color: white; font-weight: bold; text-align: center; line-height: 14px; font-size: 12px; }
+  .checklist.teal   li.checked::before { background: var(--teal); }
+  .checklist.green  li.checked::before { background: var(--green); }
+  .checklist.sky    li.checked::before { background: var(--sky-dark); }
+  .checklist.yellow li.checked::before { background: var(--gold); }
+
+  /* ── CALLOUTS ── */
+  .callout { background: linear-gradient(135deg, var(--pink-soft) 0%, #FFE8EC 100%); border-radius: 20px; padding: 22px 26px; margin: 20px 0; border-left: 6px solid var(--coral); font-size: 15px; }
+  .callout-title { font-family: 'Caveat Brush', cursive; font-size: 24px; color: var(--coral-dark); margin-bottom: 6px; }
+  .callout.alert { background: linear-gradient(135deg, #FFF3CD 0%, #FFE8A8 100%); border-left-color: var(--gold); }
+  .callout.alert .callout-title { color: #8A6E14; }
+
+  /* ── TRIP INFO ── */
+  .trip-info { background: white; border-radius: 24px; padding: 22px; margin: 20px 0; box-shadow: 0 6px 20px rgba(0,0,0,0.06); display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; }
+  .info-block { padding: 14px; background: var(--cream); border-radius: 14px; border-left: 4px solid var(--teal); }
+  .info-block.pink  { border-left-color: var(--coral); }
+  .info-block.green { border-left-color: var(--green); }
+  .info-block.gold  { border-left-color: var(--gold); }
+  .info-label { font-family: 'Caveat Brush', cursive; font-size: 20px; color: var(--teal-dark); line-height: 1; margin-bottom: 6px; }
+  .info-block.pink  .info-label { color: var(--coral-dark); }
+  .info-block.green .info-label { color: var(--green-dark); }
+  .info-block.gold  .info-label { color: #8A6E14; }
+  .info-value { font-size: 14px; color: var(--ink); font-weight: 500; }
+  .info-sub { font-size: 12px; color: var(--ink-soft); margin-top: 2px; }
+
+  /* ── BUDGET ── */
+  .budget { background: linear-gradient(135deg, var(--sky) 0%, var(--teal) 100%); color: white; border-radius: 24px; padding: 28px; text-align: center; margin: 30px 0; box-shadow: 0 8px 24px rgba(95,184,184,0.25); }
+  .budget-title { font-family: 'Caveat Brush', cursive; font-size: 32px; margin-bottom: 8px; }
+  .budget-num { font-family: 'Caveat Brush', cursive; font-size: 44px; line-height: 1; margin: 10px 0; }
+
+  /* ── SHOPPING ── */
+  .shopping { background: white; border-radius: 24px; padding: 28px; margin: 24px 0; box-shadow: 0 6px 20px rgba(0,0,0,0.06); border: 3px dashed var(--coral); }
+  .shopping h3 { font-family: 'Caveat Brush', cursive; font-size: 32px; color: var(--coral-dark); text-align: center; margin-bottom: 16px; }
+  .shopping-items { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .shop-item { background: var(--cream); border-radius: 14px; padding: 12px 14px; font-size: 14px; display: flex; gap: 10px; align-items: flex-start; }
+  .shop-item-tag { font-family: 'Caveat Brush', cursive; color: var(--teal-dark); font-size: 18px; min-width: 24px; }
+
+  /* ── FOOTER ── */
+  .footer { text-align: center; padding: 40px 20px; font-family: 'Caveat', cursive; font-size: 26px; color: var(--coral-dark); }
+  .footer-heart { color: var(--coral); }
+
+  /* ── UTIL ── */
+  .clear-btn { display: block; margin: 0 auto 8px; background: none; border: 2px solid var(--cream-dark); border-radius: 999px; padding: 6px 18px; font-family: 'Fredoka', sans-serif; font-size: 13px; color: var(--ink-soft); cursor: pointer; transition: all 0.15s; }
+  .clear-btn:hover { border-color: var(--coral); color: var(--coral-dark); }
+
+  @media (max-width: 600px) {
+    body { padding: 12px; }
+    .hero { padding: 40px 20px 70px; border-radius: 24px; }
+    .section-title { font-size: 34px; }
+  }
+  @media print {
+    .fit-strip:not(:has(.fp)), .cam-btn { display: none; }
+    .day-card, .checklist, .shopping { page-break-inside: avoid; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="palm palm-l">🌴</div>
+    <div class="palm palm-r">🌴</div>
+    <h1 class="hero-title">Tauruses<br>Take On Cabo</h1>
+    <div class="hero-sub"><span class="hero-emoji">🐚</span> the it-girl packing edit <span class="hero-emoji">🍹</span></div>
+    <div class="hero-dates">✨ Sat May 2 → Sat May 9 · 6 nights · 11–13 girlies ✨</div>
+  </section>
+
+  <!-- BRIEF -->
+  <div class="callout">
+    <div class="callout-title">The Brief 💌</div>
+    <strong>Nobu</strong> on Day 1. A <strong>BBQ + pool day</strong> plus Mariah's b-day club night mid-trip. A <strong>24K gold BLACK ATTIRE dinner</strong> for Mariah's actual b-day. <strong>Boat day + sunset gratitude + street tacos + skinnydip at 3 AM</strong> to close it out. Every day needs a fit, every night needs a moment.
+  </div>
+
+  <!-- BLACK ATTIRE ALERT -->
+  <div class="callout alert">
+    <div class="callout-title">⚠️ Heads up on the black dress</div>
+    You said the black lace fringe was for the "day before last" dinner — but the updated itinerary has a <strong>required BLACK ATTIRE dinner on Thursday May 7</strong> (Mariah's 24K Gold bday dinner). The fringe dress is literally made for that slot. I put it there. If you'd rather save it for Friday's sunset gratitude dinner instead, let me know and I'll swap + add a black dress to the shopping list.
+  </div>
+
+  <!-- TRIP INFO -->
+  <div class="trip-info">
+    <div class="info-block pink">
+      <div class="info-label">✈️ Your flight</div>
+      <div class="info-value">Arrive 10:25 AM Sat May 2</div>
+      <div class="info-sub">Depart 6:39 PM Sat May 9</div>
+    </div>
+    <div class="info-block">
+      <div class="info-label">🏠 Your room</div>
+      <div class="info-value">Room 3 — with Tre'Shur</div>
+    </div>
+    <div class="info-block green">
+      <div class="info-label">🚕 Your Uber</div>
+      <div class="info-value">Uber 1</div>
+      <div class="info-sub">Kimani · Zeki · Lauren · you</div>
+    </div>
+    <div class="info-block gold">
+      <div class="info-label">💸 Payments due</div>
+      <div class="info-value">BNB: not paid yet</div>
+      <div class="info-sub">$200 Zelle preferred · 951-760-0216</div>
+    </div>
+  </div>
+
+  <!-- FIT GALLERY OVERVIEW -->
+  <h2 class="section-title">📸 Fit Gallery</h2>
+  <p class="section-sub">your photos appear here as you add them · click any to zoom · click a day to jump to it</p>
+  <div class="gallery-strip" id="galleryStrip"></div>
+
+  <!-- DAY-BY-DAY -->
+  <h2 class="section-title">✨ The Fit Plan ✨</h2>
+  <p class="section-sub">📸 on each fit row to upload — or drag a photo directly onto any fit</p>
+
+  <div class="days">
+
+    <!-- DAY 1 -->
+    <div class="day-card" id="card-1">
+      <div class="day-tag">Day 1</div>
+      <div class="day-title">✈️ Land · NOBU 🥢 · Club<br><span class="day-date">Sat May 2</span></div>
+
+      <div class="fit-wrap" data-day="1" data-fit="0">
+        <div class="fit travel">
+          <span class="fit-label">Travel:</span>
+          <span class="fit-desc">your travel fit <span class="have">have</span> · lands 10:25 AM</span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+
+      <div class="fit-wrap" data-day="1" data-fit="1">
+        <div class="fit activity">
+          <span class="fit-label">1 PM lunch:</span>
+          <span class="fit-desc">stay in travel fit or throw on a sundress over bikini</span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+
+      <div class="fit-wrap" data-day="1" data-fit="2">
+        <div class="fit dinner">
+          <span class="fit-label">Beach pics + Nobu 8:30:</span>
+          <span class="fit-desc">pink plunge long-sleeve mini <span class="have">have</span> 💖</span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+
+      <div class="fit-wrap" data-day="1" data-fit="3">
+        <div class="fit club">
+          <span class="fit-label">Club #1:</span>
+          <span class="fit-desc">a club fit <span class="need">shop</span></span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+    </div>
+
+    <!-- DAY 2 -->
+    <div class="day-card teal" id="card-2">
+      <div class="day-tag">Day 2</div>
+      <div class="day-title">☀️ Open Day · Dinner · Club<br><span class="day-date">Sun May 3</span></div>
+
+      <div class="fit-wrap" data-day="2" data-fit="0">
+        <div class="fit beach">
+          <span class="fit-label">Day:</span>
+          <span class="fit-desc">red &amp; pink stripe bikini <span class="have">have</span> + cover-up <span class="need">shop</span></span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+
+      <div class="fit-wrap" data-day="2" data-fit="1">
+        <div class="fit dinner">
+          <span class="fit-label">Dinner:</span>
+          <span class="fit-desc">orange-pink ombré halter <span class="have">have</span> 🌅</span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+
+      <div class="fit-wrap" data-day="2" data-fit="2">
+        <div class="fit club">
+          <span class="fit-label">Club #2:</span>
+          <span class="fit-desc">a club fit <span class="need">shop</span></span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+    </div>
+
+    <!-- DAY 3 -->
+    <div class="day-card green" id="card-3">
+      <div class="day-tag">Day 3</div>
+      <div class="day-title">🏖️ Open Day · Dinner · Club<br><span class="day-date">Mon May 4</span></div>
+
+      <div class="fit-wrap" data-day="3" data-fit="0">
+        <div class="fit beach">
+          <span class="fit-label">Day:</span>
+          <span class="fit-desc">re-wear a bikini + cover-up · chill day</span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+
+      <div class="fit-wrap" data-day="3" data-fit="1">
+        <div class="fit dinner">
+          <span class="fit-label">Dinner:</span>
+          <span class="fit-desc">a flowy dinner dress <span class="need">shop</span></span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+
+      <div class="fit-wrap" data-day="3" data-fit="2">
+        <div class="fit club">
+          <span class="fit-label">Club #3:</span>
+          <span class="fit-desc">teal "Tell Me" top + hot pink fringe skirt <span class="have">have</span> 💖</span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+    </div>
+
+    <!-- DAY 4 -->
+    <div class="day-card" id="card-4">
+      <div class="day-tag">Day 4</div>
+      <div class="day-title">🌮 Cinco de Mayo · Open Day<br><span class="day-date">Tue May 5</span></div>
+
+      <div class="fit-wrap" data-day="4" data-fit="0">
+        <div class="fit beach">
+          <span class="fit-label">Day:</span>
+          <span class="fit-desc">teal color-block bikini <span class="have">have</span> + cover-up <span class="need">shop</span></span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+
+      <div class="fit-wrap" data-day="4" data-fit="1">
+        <div class="fit club">
+          <span class="fit-label">Cinco night:</span>
+          <span class="fit-desc">a Cinco night fit <span class="need">shop</span></span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+    </div>
+
+    <!-- DAY 5 -->
+    <div class="day-card green" id="card-5">
+      <div class="day-tag">Day 5</div>
+      <div class="day-title">🍖 BBQ + Pool · 🎂 MARIAH B-DAY CLUB<br><span class="day-date">Wed May 6</span></div>
+
+      <div class="fit-wrap" data-day="5" data-fit="0">
+        <div class="fit beach">
+          <span class="fit-label">BBQ / pool:</span>
+          <span class="fit-desc">Body by Raven chill short set <span class="have">have</span> over bikini 🏋️</span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+
+      <div class="fit-wrap" data-day="5" data-fit="1">
+        <div class="fit club">
+          <span class="fit-label">Midnight section:</span>
+          <span class="fit-desc">a birthday showstopper fit ✨ <span class="need">shop</span></span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+    </div>
+
+    <!-- DAY 6 -->
+    <div class="day-card gold" id="card-6">
+      <div class="day-tag">🎂 Day 6</div>
+      <div class="day-title">🏖️ Medano + Jet Ski · 24K GOLD DINNER<br><span class="day-date">Thu May 7</span></div>
+
+      <div class="fit-wrap" data-day="6" data-fit="0">
+        <div class="fit beach">
+          <span class="fit-label">Medano + jet ski:</span>
+          <span class="fit-desc">sporty bikini + quick-dry shorts <span class="need">shop</span></span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+
+      <div class="fit-wrap" data-day="6" data-fit="1">
+        <div class="fit black">
+          <span class="fit-label">7PM 24K dinner:</span>
+          <span class="fit-desc">BLACK LACE FRINGE ONE-SHOULDER ✨ <span class="have">have</span> <span class="flag">BLACK ATTIRE</span></span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+
+      <div class="fit-wrap" data-day="6" data-fit="2">
+        <div class="fit activity">
+          <span class="fit-label">Chill bar:</span>
+          <span class="fit-desc">keep the fringe dress on or swap into something easy</span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+    </div>
+
+    <!-- DAY 7 -->
+    <div class="day-card teal" id="card-7">
+      <div class="day-tag">Day 7</div>
+      <div class="day-title">🎧 Hiphop Boat · Sunset · Tacos · Club · 🌊 Skinnydip<br><span class="day-date">Fri May 8</span></div>
+
+      <div class="fit-wrap" data-day="7" data-fit="0">
+        <div class="fit beach">
+          <span class="fit-label">Hiphop boat:</span>
+          <span class="fit-desc">B&amp;W stripe set <span class="have">have</span> over bikini — twerkable 🍑</span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+
+      <div class="fit-wrap" data-day="7" data-fit="1">
+        <div class="fit dinner">
+          <span class="fit-label">7PM Gratitude sunset:</span>
+          <span class="fit-desc">a flowy dress <span class="need">shop</span></span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+
+      <div class="fit-wrap" data-day="7" data-fit="2">
+        <div class="fit travel">
+          <span class="fit-label">Street tacos:</span>
+          <span class="fit-desc">stay casual — jeans + cute top</span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+
+      <div class="fit-wrap" data-day="7" data-fit="3">
+        <div class="fit club">
+          <span class="fit-label">Midnight club:</span>
+          <span class="fit-desc">a final-night club fit <span class="need">shop</span></span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+
+      <div class="fit-wrap" data-day="7" data-fit="4">
+        <div class="fit activity">
+          <span class="fit-label">3AM Skinnydip:</span>
+          <span class="fit-desc">robe or wrap + slides for the walk back 🫠</span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+    </div>
+
+    <!-- DAY 8 -->
+    <div class="day-card sky" id="card-8">
+      <div class="day-tag">Day 8</div>
+      <div class="day-title">🛫 Head Home<br><span class="day-date">Sat May 9 · depart 6:39 PM</span></div>
+
+      <div class="fit-wrap" data-day="8" data-fit="0">
+        <div class="fit travel">
+          <span class="fit-label">Airport:</span>
+          <span class="fit-desc">re-wear your travel fit <span class="have">have</span></span>
+          <button class="cam-btn" title="Add outfit photo">📸</button>
+        </div>
+        <div class="fit-strip"></div>
+      </div>
+    </div>
+
+  </div><!-- .days -->
+
+  <!-- DRESS USAGE SUMMARY -->
+  <div class="callout" style="margin-top:28px;">
+    <div class="callout-title">💃 Your pieces, placed</div>
+    <ul style="padding-left:20px;margin-top:6px;">
+      <li style="padding:3px 0;"><strong>Travel fit</strong> → Day 1 flight + Day 8 home</li>
+      <li style="padding:3px 0;"><strong>Pink plunge long-sleeve mini</strong> → Day 1 Nobu 💖</li>
+      <li style="padding:3px 0;"><strong>Red/pink stripe bikini</strong> → Day 2 pool/beach</li>
+      <li style="padding:3px 0;"><strong>Orange-pink ombré halter</strong> → Day 2 dinner 🌅</li>
+      <li style="padding:3px 0;"><strong>Teal "Tell Me" top + hot pink fringe skirt</strong> → Day 3 club 💖</li>
+      <li style="padding:3px 0;"><strong>Teal color-block bikini</strong> → Day 4 Cinco beach</li>
+      <li style="padding:3px 0;"><strong>Body by Raven chill short set</strong> → Day 5 BBQ 🏋️</li>
+      <li style="padding:3px 0;"><strong>Black lace fringe one-shoulder</strong> → Day 6 24K dinner <span class="flag">BLACK ATTIRE</span></li>
+      <li style="padding:3px 0;"><strong>B&amp;W stripe set</strong> → Day 7 hiphop boat 🎧</li>
+    </ul>
+  </div>
+
+  <!-- BUDGET -->
+  <div class="budget">
+    <div class="budget-title">💰 Known costs (per the sheet)</div>
+    <div style="font-size:15px;opacity:0.95;margin-bottom:10px;">Hotel + resort fee: <strong>$105.98/pp</strong> · Groceries: <strong>$27/pp</strong></div>
+    <div class="budget-num">+ $300–500 spending $</div>
+    <div style="font-size:13px;margin-top:10px;opacity:0.85;">Cabo clubs run $40–80 cover, and drinks add up fast 👀</div>
+  </div>
+
+  <!-- SHOPPING LIST -->
+  <div class="shopping">
+    <h3>🛒 Still to Buy</h3>
+    <div class="shopping-items">
+      <div class="shop-item"><span class="shop-item-tag">💃</span><span><b>A club fit</b> — Day 1</span></div>
+      <div class="shop-item"><span class="shop-item-tag">🧶</span><span><b>A beach cover-up</b> — Day 2</span></div>
+      <div class="shop-item"><span class="shop-item-tag">💃</span><span><b>A club fit</b> — Day 2</span></div>
+      <div class="shop-item"><span class="shop-item-tag">💖</span><span><b>A flowy dinner dress</b> — Day 3</span></div>
+      <div class="shop-item"><span class="shop-item-tag">🧶</span><span><b>A beach cover-up</b> — Day 4 (Cinco)</span></div>
+      <div class="shop-item"><span class="shop-item-tag">🌮</span><span><b>A Cinco night fit</b> — Day 4</span></div>
+      <div class="shop-item"><span class="shop-item-tag">🎂</span><span><b>A birthday showstopper fit</b> — Day 5</span></div>
+      <div class="shop-item"><span class="shop-item-tag">👙</span><span><b>A sporty bikini</b> — Day 6</span></div>
+      <div class="shop-item"><span class="shop-item-tag">🩳</span><span><b>Quick-dry shorts</b> — Day 6</span></div>
+      <div class="shop-item"><span class="shop-item-tag">🌅</span><span><b>A flowy sunset dress</b> — Day 7</span></div>
+      <div class="shop-item"><span class="shop-item-tag">💎</span><span><b>A final-night club fit</b> — Day 7</span></div>
+      <div class="shop-item"><span class="shop-item-tag">👘</span><span><b>A robe + slides</b> — skinnydip walk-back</span></div>
+    </div>
+    <div style="text-align:center;margin-top:14px;font-size:13px;color:var(--ink-soft);font-style:italic;">12 things to shop · pick whatever colors feel like you ✨</div>
+  </div>
+
+  <!-- CHECKLISTS -->
+  <h2 class="section-title">💌 The Everything Else</h2>
+  <p class="section-sub">click to check off as you pack · saves automatically</p>
+
+  <div class="checklist-grid">
+
+    <div class="checklist">
+      <div class="checklist-title">👛 Accessories</div>
+      <ul>
+        <li>Wide-brim straw beach hat</li>
+        <li>White baseball / bucket hat (boat)</li>
+        <li>Oversized sunnies × 2+</li>
+        <li>Gold jewelry stack</li>
+        <li>Silver / rhinestone set</li>
+        <li>Gold statement pieces for 24K dinner ✨</li>
+        <li>Straw tote (beach)</li>
+        <li>Crossbody (day)</li>
+        <li>Going-out clutch</li>
+        <li>Body chain / waist beads</li>
+        <li>Anklets + toe rings</li>
+        <li>Claw clips + silk scrunchies</li>
+        <li>Bangles</li>
+        <li>Rings</li>
+      </ul>
+    </div>
+
+    <div class="checklist teal">
+      <div class="checklist-title">👠 Shoes</div>
+      <ul>
+        <li>2 pairs heels</li>
+        <li>1 pair sandals</li>
+        <li>1 pair sneakers</li>
+        <li>Flip flops / slides (pool + skinnydip walk)</li>
+        <li>Backup strappy heel in a statement color</li>
+      </ul>
+    </div>
+
+    <div class="checklist green">
+      <div class="checklist-title">🌞 Beach / Pool</div>
+      <ul>
+        <li>Reef-safe sunscreen SPF 30+</li>
+        <li>Face sunscreen (tinted if you wear it)</li>
+        <li>SPF lip balm</li>
+        <li>Aloe / after-sun gel</li>
+        <li>Waterproof mascara</li>
+        <li>Setting spray</li>
+        <li>Mini microfiber towel</li>
+        <li>Dry bag (boat + jet ski)</li>
+        <li>Waterproof phone pouch</li>
+        <li>Tanning oil (SPF 15+)</li>
+        <li>Bug spray</li>
+      </ul>
+    </div>
+
+    <div class="checklist sky">
+      <div class="checklist-title">💄 Beauty</div>
+      <ul>
+        <li>Makeup remover</li>
+        <li>Cleanser</li>
+        <li>Moisturizer</li>
+        <li>Other skincare</li>
+        <li>Toothbrush + toothpaste</li>
+        <li>Sunscreen</li>
+        <li>Heat protectant + mini wand</li>
+        <li>Dry shampoo (essential)</li>
+        <li>Hair oil / leave-in</li>
+        <li>Edge control + slick bun kit</li>
+        <li>Bronzer, blush, highlight</li>
+        <li>Lashes + glue (several pairs)</li>
+        <li>3 lip options (nude, red, gloss)</li>
+        <li>Perfume</li>
+        <li>Razor + shave cream</li>
+      </ul>
+    </div>
+
+    <div class="checklist yellow">
+      <div class="checklist-title">💊 Essentials</div>
+      <ul>
+        <li>Period supplies (backup)</li>
+        <li>Melatonin (flight)</li>
+        <li>Advil + Pepto</li>
+        <li>Electrolytes × 20 (Liquid IV)</li>
+        <li>Band-aids</li>
+        <li>Deodorant</li>
+        <li>Mouthwash strips + gum</li>
+        <li>Nail file + mini polish</li>
+        <li>Prescriptions</li>
+      </ul>
+    </div>
+
+    <div class="checklist">
+      <div class="checklist-title">📱 Tech</div>
+      <ul>
+        <li>Phone charger × 1</li>
+        <li>Digital camera + charger</li>
+        <li>Portable charger × 1</li>
+        <li>Speakers × 3</li>
+        <li>Portable fan × 1</li>
+        <li>AirTag in suitcase + tote</li>
+        <li>Selfie stick or tripod</li>
+        <li>GoPro / waterproof camera</li>
+      </ul>
+    </div>
+
+    <div class="checklist green">
+      <div class="checklist-title">🍹 Group supply</div>
+      <ul>
+        <li>Liquid IV packs × 20 💧</li>
+        <li>Water (20-pack) × 1</li>
+        <li>Big Gatorade × 5</li>
+        <li>Vodka × 2</li>
+        <li>Tequila × 2</li>
+        <li>Fruit</li>
+        <li>Chips</li>
+      </ul>
+    </div>
+
+    <div class="checklist yellow">
+      <div class="checklist-title">✈️ Travel docs / $$</div>
+      <ul>
+        <li>Passport + photo backup</li>
+        <li>Itinerary + BNB address saved</li>
+        <li>No-foreign-fee credit card</li>
+        <li>Backup card</li>
+        <li>Small USD cash</li>
+        <li>Pay $200 BNB Zelle (951-760-0216)</li>
+        <li>Pack 1 fit + bikini in carry-on</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- PRO MOVES -->
+  <div class="callout" style="margin-top:28px;">
+    <div class="callout-title">✨ Pro Moves ✨</div>
+    <ul style="padding-left:20px;margin-top:6px;">
+      <li style="padding:4px 0;">Coordinate a color theme with the group for Mariah's 24K dinner — it's going to photograph insane</li>
+      <li style="padding:4px 0;">Lay out all club fits + snap a pic before packing — catches repeats</li>
+      <li style="padding:4px 0;">Steam everything the moment you land</li>
+      <li style="padding:4px 0;">Liquid IV every morning 💧</li>
+      <li style="padding:4px 0;">Pre-game at the BNB saves $$$ on club drinks</li>
+    </ul>
+  </div>
+
+  <div style="text-align:center;margin-top:20px;">
+    <button class="clear-btn" onclick="confirmClear()">🗑 clear all photos</button>
+  </div>
+
+  <div class="footer">
+    have the best trip, bestie <span class="footer-heart">♡</span><br>
+    <span style="font-size:18px;">cabo isn't ready for you 🌴🦩</span>
+  </div>
+
+</div><!-- .wrap -->
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lb" onclick="closeLb(event)">
+  <div class="lb-close" onclick="document.getElementById('lb').classList.remove('open')">×</div>
+  <img id="lbImg" src="" alt="">
+</div>
+
+<script>
+// ── Storage ─────────────────────────────────────────────────────
+const key = (day, fit) => `cabo-fit-${day}-${fit}`;
+
+function getImgs(day, fit) {
+  try { return JSON.parse(localStorage.getItem(key(day, fit)) || '[]'); }
+  catch { return []; }
+}
+function saveImgs(day, fit, arr) {
+  try { localStorage.setItem(key(day, fit), JSON.stringify(arr)); }
+  catch (e) {
+    if (e.name === 'QuotaExceededError') alert('Storage full — try removing some photos or use smaller images.');
+  }
+}
+
+// ── Resize helper ────────────────────────────────────────────────
+function resizeAndStore(file, onDone) {
+  const MAX = 900, QUALITY = 0.82;
+  const url = URL.createObjectURL(file);
+  const img = new Image();
+  img.onload = () => {
+    let w = img.width, h = img.height;
+    if (w > MAX || h > MAX) {
+      const r = Math.min(MAX / w, MAX / h);
+      w = Math.round(w * r); h = Math.round(h * r);
+    }
+    const c = document.createElement('canvas');
+    c.width = w; c.height = h;
+    c.getContext('2d').drawImage(img, 0, 0, w, h);
+    URL.revokeObjectURL(url);
+    onDone(c.toDataURL('image/jpeg', QUALITY));
+  };
+  img.src = url;
+}
+
+// ── Render one fit-strip ─────────────────────────────────────────
+function renderStrip(wrap) {
+  const day = +wrap.dataset.day;
+  const fit = +wrap.dataset.fit;
+  const strip = wrap.querySelector('.fit-strip');
+  const btn   = wrap.querySelector('.cam-btn');
+  const imgs  = getImgs(day, fit);
+
+  strip.innerHTML = '';
+
+  imgs.forEach((src, i) => {
+    const fp = document.createElement('div');
+    fp.className = 'fp';
+
+    const img = document.createElement('img');
+    img.src = src;
+    img.alt = '';
+    img.onclick = () => openLb(src);
+
+    const rm = document.createElement('button');
+    rm.className = 'rm';
+    rm.textContent = '×';
+    rm.title = 'Remove';
+    rm.onclick = (e) => {
+      e.stopPropagation();
+      const a = getImgs(day, fit);
+      a.splice(i, 1);
+      saveImgs(day, fit, a);
+      renderStrip(wrap);
+      renderGallery();
+    };
+
+    fp.appendChild(img);
+    fp.appendChild(rm);
+    strip.appendChild(fp);
+  });
+
+  // camera button state
+  if (imgs.length) {
+    btn.classList.add('has-photos');
+    let dot = btn.querySelector('.count-dot');
+    if (!dot) { dot = document.createElement('span'); dot.className = 'count-dot'; btn.appendChild(dot); }
+    dot.textContent = imgs.length;
+  } else {
+    btn.classList.remove('has-photos');
+    const dot = btn.querySelector('.count-dot');
+    if (dot) dot.remove();
+  }
+}
+
+// ── Handle dropped / selected files ─────────────────────────────
+function addFiles(files, wrap) {
+  const day = +wrap.dataset.day;
+  const fit = +wrap.dataset.fit;
+  const valid = Array.from(files).filter(f => f.type.startsWith('image/'));
+  if (!valid.length) return;
+  let done = 0;
+  valid.forEach(f => {
+    resizeAndStore(f, dataUrl => {
+      const a = getImgs(day, fit);
+      a.push(dataUrl);
+      saveImgs(day, fit, a);
+      done++;
+      if (done === valid.length) { renderStrip(wrap); renderGallery(); }
+    });
+  });
+}
+
+function triggerPicker(wrap) {
+  const inp = document.createElement('input');
+  inp.type = 'file'; inp.accept = 'image/*'; inp.multiple = true;
+  inp.onchange = e => addFiles(e.target.files, wrap);
+  inp.click();
+}
+
+// ── Gallery strip (top overview) ─────────────────────────────────
+const DAYS = [
+  { num:1, label:'Day 1',    date:'Sat May 2'  },
+  { num:2, label:'Day 2',    date:'Sun May 3'  },
+  { num:3, label:'Day 3',    date:'Mon May 4'  },
+  { num:4, label:'Day 4',    date:'Tue May 5'  },
+  { num:5, label:'Day 5',    date:'Wed May 6'  },
+  { num:6, label:'🎂 Day 6', date:'Thu May 7'  },
+  { num:7, label:'Day 7',    date:'Fri May 8'  },
+  { num:8, label:'Day 8',    date:'Sat May 9'  },
+];
+
+function getAllDayImgs(dayNum) {
+  const all = [];
+  document.querySelectorAll(`.fit-wrap[data-day="${dayNum}"]`).forEach(w => {
+    all.push(...getImgs(dayNum, +w.dataset.fit));
+  });
+  return all;
+}
+
+function renderGallery() {
+  const strip = document.getElementById('galleryStrip');
+  strip.innerHTML = '';
+  DAYS.forEach(d => {
+    const imgs = getAllDayImgs(d.num);
+    const thumb = document.createElement('div');
+    thumb.className = 'gallery-day-thumb';
+    thumb.onclick = () => document.getElementById(`card-${d.num}`).scrollIntoView({ behavior:'smooth', block:'center' });
+
+    const numEl = document.createElement('div');
+    numEl.className = 'gd-num';
+    numEl.textContent = d.label;
+    thumb.appendChild(numEl);
+
+    const imgBox = document.createElement('div');
+    imgBox.className = 'gd-imgs';
+    if (!imgs.length) {
+      const empty = document.createElement('div');
+      empty.className = 'gd-empty';
+      empty.textContent = '📸';
+      imgBox.appendChild(empty);
+    } else {
+      imgs.slice(0, 4).forEach(src => {
+        const img = document.createElement('img');
+        img.src = src;
+        img.onclick = e => { e.stopPropagation(); openLb(src); };
+        imgBox.appendChild(img);
+      });
+      if (imgs.length > 4) {
+        const more = document.createElement('div');
+        more.style.cssText = 'width:100%;font-size:10px;color:var(--ink-soft);text-align:center;margin-top:2px;';
+        more.textContent = `+${imgs.length - 4} more`;
+        imgBox.appendChild(more);
+      }
+    }
+    thumb.appendChild(imgBox);
+
+    const dateEl = document.createElement('div');
+    dateEl.className = 'gd-date';
+    dateEl.textContent = d.date;
+    thumb.appendChild(dateEl);
+
+    strip.appendChild(thumb);
+  });
+}
+
+// ── Lightbox ─────────────────────────────────────────────────────
+function openLb(src) {
+  document.getElementById('lbImg').src = src;
+  document.getElementById('lb').classList.add('open');
+}
+function closeLb(e) {
+  if (e.target === document.getElementById('lb')) document.getElementById('lb').classList.remove('open');
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') document.getElementById('lb').classList.remove('open'); });
+
+// ── Clear all ────────────────────────────────────────────────────
+function confirmClear() {
+  if (!confirm('Remove all uploaded photos? This cannot be undone.')) return;
+  document.querySelectorAll('.fit-wrap').forEach(w => {
+    saveImgs(+w.dataset.day, +w.dataset.fit, []);
+    renderStrip(w);
+  });
+  renderGallery();
+}
+
+// ── Checklist persistence ─────────────────────────────────────────
+function initChecklists() {
+  document.querySelectorAll('.checklist li').forEach((li, i) => {
+    if (localStorage.getItem(`cabo-check-${i}`) === '1') li.classList.add('checked');
+    li.addEventListener('click', () => {
+      li.classList.toggle('checked');
+      localStorage.setItem(`cabo-check-${i}`, li.classList.contains('checked') ? '1' : '0');
+    });
+  });
+}
+
+// ── Init ──────────────────────────────────────────────────────────
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('.fit-wrap').forEach(wrap => {
+    renderStrip(wrap);
+
+    // camera button
+    wrap.querySelector('.cam-btn').addEventListener('click', () => triggerPicker(wrap));
+
+    // drag onto the whole fit row
+    wrap.addEventListener('dragover', e => { e.preventDefault(); wrap.classList.add('drag-over'); });
+    wrap.addEventListener('dragleave', e => { if (!wrap.contains(e.relatedTarget)) wrap.classList.remove('drag-over'); });
+    wrap.addEventListener('drop', e => { e.preventDefault(); wrap.classList.remove('drag-over'); addFiles(e.dataTransfer.files, wrap); });
+  });
+
+  initChecklists();
+  renderGallery();
+});
+</script>
+</body>
+</html>
